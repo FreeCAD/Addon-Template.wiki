@@ -103,3 +103,11 @@ Overview of all files in the template.
 ├─ package.xml
 └─ pyproject.toml
 ```
+
+- [`.editorconfig`](https://github.com/FreeCAD/Addon-Template/blob/Latest/.editorconfig)  
+  Basic formatting presets most editors support.
+  ( Line Endings , Spacing Type , .. )
+
+- [`.gitignore`](https://github.com/FreeCAD/Addon-Template/blob/Latest/.gitignore)  
+  Ignore the Python cache directories & environments.
+  
