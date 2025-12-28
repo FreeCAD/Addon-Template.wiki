@@ -105,9 +105,27 @@ Overview of all files in the template.
 ```
 
 - [`.editorconfig`](https://github.com/FreeCAD/Addon-Template/blob/Latest/.editorconfig)  
-  Basic formatting presets most editors support.
+  Basic formatting presets most editors support.  
   ( Line Endings , Spacing Type , .. )
 
 - [`.gitignore`](https://github.com/FreeCAD/Addon-Template/blob/Latest/.gitignore)  
   Ignore the Python cache directories & environments.
+
+- [`CHANGELOG.md`](https://github.com/FreeCAD/Addon-Template/blob/Latest/CHANGELOG.md)  
+  Additions, fixes, changes, .. for every version.
+
+- [`LICENSE-CODE`](https://github.com/FreeCAD/Addon-Template/blob/Latest/LICENSE-CODE)  
+  License for the source code of the addon.
+
+- [`LICENSE-ICON`](https://github.com/FreeCAD/Addon-Template/blob/Latest/LICENSE-ICON)  
+  License for the icons included in the addon.
+
+- [`README.md`](https://github.com/FreeCAD/Addon-Template/blob/Latest/README.md)  
+  Displayed as the front page of the repository.
+
+- [`package.xml`](https://github.com/FreeCAD/Addon-Template/blob/Latest/package.xml)  
+  Manifest that declares the metadata of the addon.
+
+- [`pyproject.toml`](https://github.com/FreeCAD/Addon-Template/blob/Latest/pyproject.toml)  
+  Config to define the development dependencies. 
   
