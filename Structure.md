@@ -61,6 +61,18 @@ Overview of all files in the template.
 │     └─ Header.webp
 ```
 
+- [`Resources/Documents/Overview.md`](https://github.com/FreeCAD/Addon-Template/blob/Latest/Resources/Documents/Overview.md)  
+  Page shown in the addon manager overview of the addon.  
+
+  This is a simplified page compare to the repository README as it's meant  
+  only for users and because QT doesn't handle all Markdown features well.
+
+- [`Resources/Icons/Logo.svg`](https://github.com/FreeCAD/Addon-Template/blob/Latest/Resources/Icons/Logo.svg)  
+  The icons used as the addons logo, declared in the manifest.
+
+- [`Resources/Media/Header.webp`](https://github.com/FreeCAD/Addon-Template/blob/Latest/Resources/Media/Header.webp)  
+  Header image used on the README and the Overview page.
+
 ### Logic
 
 ```
