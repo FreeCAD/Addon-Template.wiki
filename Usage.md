@@ -1,4 +1,3 @@
-# Usage
 
 To use this template for your new addon, simply  
 click the green `Use this template` button.
