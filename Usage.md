@@ -8,7 +8,7 @@ click the green `Use this template` button.
 <br/>
 
 Click on `Create a new repository` next, this  
-should open a new dialog to use the template.
+should open a new dialog to create the repository.
 
 <img width="197" height="123" alt="image" src="https://github.com/user-attachments/assets/9123819b-b938-4c65-8bc2-b116c29d972f" />
 
