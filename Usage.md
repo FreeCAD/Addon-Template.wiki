@@ -19,3 +19,11 @@ Select at least the account you want to create the repository
 in and give it a simple name i.e. the name of your addon.
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/0ce00464-7acc-4550-af89-a552bb4cf473" />
+
+<br/>
+<br/>
+
+After your repository is created, you might want to  
+customize things like the [License] you use for your addon.
+
+[License]: https://github.com/FreeCAD/Addon-Template/wiki/Licensing
