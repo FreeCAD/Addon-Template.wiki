@@ -6,11 +6,14 @@ you can choose whatever applicable [License] you prefer.
 
 <br/>
 
-Commonly used options are:
+Commonly used options for **Code** are:
 - `LGPL-3.0-or-later`
 - `LGPL-2.1-or-later`
 - `BSD-3-Clause`
 - `MIT`
+
+Commonly used options for **Assets** are:
+- `CC-BY-SA-4.0`
 
 
 [License]: https://choosealicense.com/appendix
