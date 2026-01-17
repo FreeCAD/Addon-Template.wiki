@@ -1,8 +1,8 @@
-The license of this template does NOT cover it's content!  
-➝ You can choose whatever applicable [License] you prefer.  
+The license contained within this template is exemplary,  
+you can choose whatever applicable [License] you prefer.  
   
-*Simply replace the license file & manifest Id*  
-*after you have followed the steps in [Usage]*
+*Simply replace the license file, manifest Id and any SPDX*  
+*annotations after you have followed the steps in [Usage]*
 
 <br/>
 
