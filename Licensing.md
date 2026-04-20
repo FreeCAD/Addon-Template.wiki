@@ -6,10 +6,10 @@ you can choose whatever applicable [License] you prefer.
 
 <br/>
 
-Commonly used options for **Code** are:
+The most commonly used options for addon **Code** are:
+- `LGPL-2.1-or-later` (FreeCAD's license)
 - `LGPL-3.0-or-later`
-- `LGPL-2.1-or-later`
-- `BSD-3-Clause`
+- `GPL-3.0-or-later`
 - `MIT`
 
 Commonly used options for **Assets** are:
